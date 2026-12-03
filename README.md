@@ -7,6 +7,7 @@ The developer website for Steven Tikas's games, served by GitHub Pages at
 |------|---------------|
 | `app-ads.txt` | AdMob checks it at the root of the developer website, so only Google sells ads in these games under this publisher ID. Each line comes from AdMob → Apps → app-ads.txt. |
 | `political-race/privacy.html` | Political Race's privacy policy, the URL given in Play Console and the AdMob consent message. A copy of `Political_Race/public/privacy.html`. |
+| `hold-the-floor/privacy.html` | Hold the Floor's privacy policy, for its Play listing. Made from `Hold_the_Floor/public/privacy.html` by `npm run privacy:site` there, which fills in the contact address; don't edit it here. |
 | `index.html` | A short page listing the games. |
 | `.nojekyll` | Serve the files as they are, without Jekyll. |
 
