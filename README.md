@@ -10,6 +10,7 @@ The developer website for Steven Tikas's games, served by GitHub Pages at
 | `hold-the-floor/privacy.html` | Hold the Floor's privacy policy, for its Play listing. Made from `Hold_the_Floor/public/privacy.html` by `npm run privacy:site` there, which fills in the contact address; don't edit it here. |
 | `hold-the-floor/terms.html` | Hold the Floor's terms of service, made the same way from `Hold_the_Floor/public/terms.html`. |
 | `hold-the-floor/privacy-es.html`, `hold-the-floor/terms-es.html` | The same two pages in Spanish, made the same way. |
+| `ballot-bus/privacy.html`, `ballot-bus/privacy-es.html` | Ballot Bus's privacy policy, in English and Spanish, made from `Ballot_Bus/public/` by `npm run privacy:site` there. |
 | `index.html` | A short page listing the games. |
 | `.nojekyll` | Serve the files as they are, without Jekyll. |
 
